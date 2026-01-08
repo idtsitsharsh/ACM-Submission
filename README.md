@@ -152,12 +152,18 @@ A short demo video demonstrating proxy usage, request forwarding, authentication
 
 Screenshots demonstrating:
 
-* Successful request forwarding
-* Blocked domain responses
-* Authentication behavior
-* Sample logs produced by the proxy
-
-are included directly alongside this README.
+* Testing Commad Sample
+  
+  ![Testing Commad Sample](screenshots/Testing_Commad_Sample.png)
+* Terminal View
+  
+  ![Terminal_View](screenshots/Terminal_View.png)
+* Result of Example on Terminal
+  
+  ![Result_of_Example_on_Terminal](screenshots/Result_of_Example_on_Terminal.png)
+* Result of Example on Browser
+  
+  ![Result_of_Example_on_Browser](screenshots/Result_of_Example_on_Browser.png)
 
 ---
 
