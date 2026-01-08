@@ -146,11 +146,7 @@ These documents are intended to keep the README concise while still providing co
 
 ### Demo Video
 
-A short demo video demonstrating proxy usage, request forwarding, authentication behavior, and filtering will be provided here:
-
-```
-[Demo Video Link]
-```
+A short demo video demonstrating proxy usage, request forwarding, authentication behavior, and filtering will be provided here: [Demo Video](https://youtu.be/HhjjpOQaifA)
 
 ### Screenshots
 
